@@ -96,3 +96,15 @@ footer {
     text-align: center;
     font-size: 12px;
 }
+
+/* Quotes */
+.quotes blockquote {
+    margin: 0 0 10px;
+    font-style: italic;
+    line-height: 1.5;
+}
+
+.quotes cite {
+    display: block;
+    text-align: right;
+}
