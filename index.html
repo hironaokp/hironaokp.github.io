@@ -1,145 +1,52 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ja">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>HY</title>
-    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hironao Yamato</title>
+
+    <style>
+        body {
+            margin: 20px;
+            background: white;
+            color: black;
+        }
+
+        #text {
+            font-size: 24px;
+            line-height: 1.5;
+            overflow-wrap: anywhere;
+        }
+    </style>
 </head>
+
 <body>
+    <div id="text"></div>
 
-<div class="topbar">
-    <span class="message">BUY AN INTEL, AND SPACEX! DO NOT BUY A NVIDIA!</span>
+    <script>
+        const emojis = Array.from(
+            "🫦👅👄"
+        );
 
-    <nav class="language">
-        EN｜<a href="ja.html">JP</a>
-    </nav>
-</div>  
+        const speed = 50;
+        const maxLength = 2000;
+        const buffer = [];
 
-<h1>Hello, 世界！</h1>
+        const text = document.getElementById("text");
 
-<p>
-  Hi, I'm glad that you are here, whether you stumbled upon or purposely found this page.
-  My name is Hironao Yamato.
-  I'm a programmer.
-</p>
+        setInterval(() => {
+            const i = Math.floor(Math.random() * emojis.length);
 
-<section class="biography">
-    <h2>BIO</h2>
+            buffer.push(emojis[i]);
 
-    <dl>
-        <dt>2025</dt>
-        <dd>
-	  Bachelor of Science in Physics, School of Science, Department of Physics, Osaka University
-        </dd>
-        <dt>2025</dt>
-        <dd>
-	  Intern, Linux kernel team at Fujitsu Limited.
-        </dd>
-        <dt>2027</dt>
-        <dd>
-	  Master of Science in Physics, School of Science, Department of Physics, Osaka University
-        </dd>
-        <dt>2027+</dt>
-        <dd>
-	  Software engineer, Linux kernel
-        </dd>
-    </dl>
-</section>
+            if (buffer.length > maxLength) {
+                buffer.shift();
+            }
 
-<!-- <section class="projects"> -->
-<!--     <h2>SOFTWARE TOOLS</h2> -->
+            text.textContent = buffer.join("");
 
-<!--     <dl> -->
-<!--         <dt> -->
-<!--             <a href="#">Linux</a> -->
-<!--             <small></small> -->
-<!--         </dt> -->
-<!--         <dd> -->
-<!--         </dd> -->
-<!--     </dl> -->
-<!-- </section> -->
-
-<!-- <section class="gallery"> -->
-<!--     <h2>GALLERY</h2> -->
-
-<!--     <div class="photos"> -->
-<!-- 	<a href="images/arrival0.jpg"> -->
-<!-- 	  <img src="images/arrival0.jpg" alt=""> -->
-<!-- 	</a>   -->
-<!-- 	<a href="images/arrival0.webp"> -->
-<!-- 	  <img src="images/arrival0.webp" alt=""> -->
-<!-- 	</a>   -->
-<!-- 	<a href="images/arrival1.jpg"> -->
-<!-- 	  <img src="images/arrival1.jpg" alt=""> -->
-<!-- 	</a>   -->
-<!-- 	<a href="images/arrival1.webp"> -->
-<!-- 	  <img src="images/arrival1.webp" alt=""> -->
-<!-- 	</a>   -->
-<!-- 	<a href="images/arrival2.jpg"> -->
-<!-- 	  <img src="images/arrival2.jpg" alt=""> -->
-<!-- 	</a>   -->
-<!-- 	<a href="images/arrival3.jpg"> -->
-<!-- 	  <img src="images/arrival3.jpg" alt=""> -->
-<!-- 	</a>   -->
-<!-- 	<a href="images/heat0.jpg"> -->
-<!-- 	  <img src="images/heat0.jpg" alt=""> -->
-<!-- 	</a>   -->
-<!-- 	<a href="images/heat0.webp"> -->
-<!-- 	  <img src="images/heat0.webp" alt=""> -->
-<!-- 	</a>   -->
-<!-- 	<a href="images/heat1.webp"> -->
-<!-- 	  <img src="images/heat1.webp" alt=""> -->
-<!-- 	</a>   -->
-<!-- 	<a href="images/interstellar0.jpg"> -->
-<!-- 	  <img src="images/interstellar0.jpg" alt=""> -->
-<!-- 	</a>   -->
-<!-- 	<a href="images/interstellar0.webp"> -->
-<!-- 	  <img src="images/interstellar0.webp" alt=""> -->
-<!-- 	</a>   -->
-<!-- 	<a href="images/interstellar1.jpg"> -->
-<!-- 	  <img src="images/interstellar1.jpg" alt=""> -->
-<!-- 	</a>   -->
-<!-- 	<a href="images/linus0.jpg"> -->
-<!-- 	  <img src="images/linus0.jpg" alt=""> -->
-<!-- 	</a>   -->
-<!-- 	<a href="images/linus0.webp"> -->
-<!-- 	  <img src="images/linus0.webp" alt=""> -->
-<!-- 	</a>   -->
-<!-- 	<a href="images/linus1.jpg"> -->
-<!-- 	  <img src="images/linus1.jpg" alt=""> -->
-<!-- 	</a>   -->
-<!-- 	<a href="images/linus2.jpg"> -->
-<!-- 	  <img src="images/linus2.jpg" alt=""> -->
-<!-- 	</a>   -->
-<!-- 	<a href="images/linus3.jpg"> -->
-<!-- 	  <img src="images/linus3.jpg" alt=""> -->
-<!-- 	</a>   -->
-<!-- 	<a href="images/linus4.jpg"> -->
-<!-- 	  <img src="images/linus4.jpg" alt=""> -->
-<!-- 	</a>   -->
-<!-- 	<a href="images/linux0.jpg"> -->
-<!-- 	  <img src="images/linux0.jpg" alt=""> -->
-<!-- 	</a>   -->
-<!-- 	<a href="images/shiretoko.jpg"> -->
-<!-- 	  <img src="images/shiretoko.jpg" alt=""> -->
-<!-- 	</a>   -->
-<!-- 	<a href="images/tux0.png"> -->
-<!-- 	  <img src="images/tux0.png" alt=""> -->
-<!-- 	</a>   -->
-<!-- 	<a href="images/tux0.webp"> -->
-<!-- 	  <img src="images/tux0.webp" alt=""> -->
-<!-- 	</a>   -->
-<!-- 	<a href="images/tux1.webp"> -->
-<!-- 	  <img src="images/tux1.webp" alt=""> -->
-<!-- 	</a>   -->
-<!--     </div> -->
-<!-- </section> -->
-
-<footer>
-    <p>Last updated: December 2026</p>
-</footer>
-
+            window.scrollTo(0, document.body.scrollHeight);
+        }, speed);
+    </script>
 </body>
 </html>
-
