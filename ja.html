@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hironao Yamato</title>
+
+    <style>
+        body {
+            margin: 20px;
+            background: white;
+            color: black;
+        }
+
+        #text {
+            font-size: 24px;
+            line-height: 1.5;
+            overflow-wrap: anywhere;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="text"></div>
+
+    <script>
+        const emojis = Array.from(
+            "🫦👅👄"
+        );
+
+        const speed = 50;
+        const maxLength = 2000;
+        const buffer = [];
+
+        const text = document.getElementById("text");
+
+        setInterval(() => {
+            const i = Math.floor(Math.random() * emojis.length);
+
+            buffer.push(emojis[i]);
+
+            if (buffer.length > maxLength) {
+                buffer.shift();
+            }
+
+            text.textContent = buffer.join("");
+
+            window.scrollTo(0, document.body.scrollHeight);
+        }, speed);
+    </script>
+</body>
+</html>
